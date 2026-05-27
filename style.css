@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 15px 20px;
+    flex-wrap: wrap;
+}
+
+.logo{
+    color: white;
+}
+
+.nav-links{
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+.nav-links a:hover{
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+}
+
+#menu-btn{
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.section{
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hidden{
+    display: none;
+}
+
+.container{
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+}
+
+.task-input{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#taskInput{
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+}
+
+#addTaskBtn{
+    padding: 12px 20px;
+    border: none;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+#addTaskBtn:hover{
+    background-color: #555;
+}
+
+.task-list{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.task-card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-btn{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+@media (max-width:768px){
+
+    #menu-btn{
+        display: block;
+    }
+
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .nav-links.active{
+        display: flex;
+    }
+
+    .task-input{
+        flex-direction: column;
+    }
+
+    .task-list{
+        grid-template-columns: 1fr;
+    }
+
+    .task-card{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
